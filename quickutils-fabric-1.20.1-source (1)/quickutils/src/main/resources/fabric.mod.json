@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "quickutils",
+  "version": "${version}",
+  "name": "Quick Utils",
+  "description": "Client-side utilities: Mouse Tweaks-style inventory moves, fullbright, zoom, auto sprint, player health indicator, info HUD.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.quickutils.QuickUtilsClient"]
+  },
+  "mixins": ["quickutils.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

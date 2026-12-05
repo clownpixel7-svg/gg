@@ -1,0 +1,9 @@
+{
+  "category.quickutils": "Quick Utils",
+  "key.quickutils.fullbright": "Toggle Fullbright",
+  "key.quickutils.zoom": "Zoom (hold)",
+  "key.quickutils.autosprint": "Toggle Auto Sprint",
+  "key.quickutils.hud": "Toggle Info HUD",
+  "key.quickutils.health": "Toggle Health Indicators",
+  "key.quickutils.mousetweaks": "Toggle Mouse Tweaks"
+}
