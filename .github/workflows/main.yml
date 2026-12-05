@@ -3,6 +3,9 @@ on: [push, workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-22.04
+    defaults:
+      run:
+        working-directory: "quickutils-fabric-1.20.1-source (1)/quickutils"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -16,4 +19,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: quickutils-jar
-          path: build/libs/*.jar
+          path: "quickutils-fabric-1.20.1-source (1)/quickutils/build/libs/*.jar"
